@@ -114,7 +114,6 @@ h6 {
     --fs-tp-1: clamp(1.25rem, 1.162rem + 0.3756vw, 1.5rem);
     --fs-tp-2: clamp(0.875rem, 0.831rem + 0.1878vw, 1rem);
     --fs-tp-3: clamp(0.75rem, 0.706rem + 0.1878vw, 0.875rem);
-    --fs-tp-4: 0.875rem;
 }
 
 article {
@@ -146,11 +145,11 @@ article>span {
     background-color: var(--clr-yellow);
     padding: 0.25rem 0.75rem;
     border-radius: 0.5rem;
-    display: inline-block;
     font-weight: var(--fw-extra-bold);
     align-self: flex-start;
     margin-top: 0.75rem;
 }
+
 article>p:first-of-type {
     font-size: var(--fs-tp-3);
 }
@@ -164,7 +163,6 @@ article>p:last-of-type {
 
 article>h1 {
     font-size: var(--fs-tp-1);
-    color: var(--clr-gray-950);
     font-weight: var(--fw-extra-bold);
 }
 
@@ -172,7 +170,7 @@ footer>p {
     font-size: var(--fs-tp-3);
     color: var(--clr-gray-950);
     font-weight: var(--fw-extra-bold);
-    
+
 }
 
 footer>img {
