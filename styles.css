@@ -99,8 +99,6 @@ h6 {
 #root,
 #__next {
     isolation: isolate;
-
-
 }
 
 :root {
@@ -116,7 +114,7 @@ h6 {
     --fs-tp-3: clamp(0.75rem, 0.706rem + 0.1878vw, 0.875rem);
 }
 
-article {
+.card-article {
     background-color: var(--clr-white);
     padding: 1.5rem;
     border-radius: 1.5rem;
@@ -129,17 +127,17 @@ article {
     gap: 0.75rem;
 }
 
-article>img {
+.card-image {
     border-radius: 0.75rem;
 }
 
-article>footer {
+.card-footer {
     display: flex;
     align-items: center;
     gap: 0.75rem;
 }
 
-article>span {
+.card-tag {
     font-size: var(--fs-tp-3);
     color: var(--clr-gray-950);
     background-color: var(--clr-yellow);
@@ -150,30 +148,29 @@ article>span {
     margin-top: 0.75rem;
 }
 
-article>p:first-of-type {
+.card-date {
     font-size: var(--fs-tp-3);
 }
 
-article>p:last-of-type {
+.card-description {
     color: var(--clr-gray-500);
     font-size: var(--fs-tp-2);
     font-weight: var(--fw-medium);
     max-width: 35ch;
 }
 
-article>h1 {
+.card-title {
     font-size: var(--fs-tp-1);
     font-weight: var(--fw-extra-bold);
 }
 
-footer>p {
+.card-author {
     font-size: var(--fs-tp-3);
     color: var(--clr-gray-950);
-    font-weight: var(--fw-extra-bold);
-
+    font-weight: var(--fw-extra-bold);  
 }
 
-footer>img {
+.card-avatar-image {
     width: 32px;
     height: 32px;
     border-radius: 50%;
